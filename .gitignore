@@ -9,3 +9,7 @@ build/
 *.pdb
 *.dSYM/
 *.log
+
+# KBT build tool output
+/.kbt/
+/Intermediate/
