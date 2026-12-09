@@ -9,7 +9,7 @@ public sealed class SoLoudSmokeTarget : TargetRules
 		Type = TargetType.Test;
 		OutputName = "soloud_smoke";
 		Modules.Add("SoLoud");
-		TestSources.Add("tests/smoke.cpp");
+		Sources.Add("tests/smoke.cpp");
 		TestGroup = "audio";
 		LinkOptions.Add("-lm");
 	}
@@ -24,7 +24,7 @@ public sealed class SoLoudMixBenchmarkTarget : TargetRules
 		Type = TargetType.Benchmark;
 		OutputName = "soloud_mix_benchmark";
 		Modules.Add("SoLoud");
-		TestSources.Add("benchmarks/mix.cpp");
+		Sources.Add("benchmarks/mix.cpp");
 		LinkOptions.Add("-lm");
 	}
 }
@@ -38,7 +38,7 @@ public sealed class SoLoudDeviceSmokeTarget : TargetRules
 		Type = TargetType.Program;
 		OutputName = "soloud_miniaudio_device_smoke";
 		Modules.Add("SoLoud");
-		TestSources.Add("tests/miniaudio_device_smoke.cpp");
+		Sources.Add("tests/miniaudio_device_smoke.cpp");
 		LinkOptions.Add("-lm");
 	}
 }
@@ -51,7 +51,7 @@ public sealed class SoLoudRecoveryPolicyTarget : TargetRules
 		Type = TargetType.Test;
 		OutputName = "soloud_miniaudio_recovery_policy";
 		Modules.Add("SoLoud");
-		TestSources.Add("tests/miniaudio_recovery_policy.cpp");
+		Sources.Add("tests/miniaudio_recovery_policy.cpp");
 		TestGroup = "audio";
 		LinkOptions.Add("-lm");
 	}
