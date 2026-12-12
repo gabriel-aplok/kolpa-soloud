@@ -10,7 +10,7 @@ namespace
 	{
 		std::vector<bool> attempts;
 		std::size_t resultIndex = 0;
-		const auto target = SoLoud::chooseMiniaudioRecoveryTarget(hasSelectedDevice, [&](bool selected)
+		const auto target = SoLoud::chooseMiniaudioRecoveryTarget(hasSelectedDevice, [&](bool selected) -> bool
 		{
 			attempts.push_back(selected);
 			if (resultIndex == openResults.size())
